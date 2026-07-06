@@ -4,7 +4,7 @@
 A blazing-fast, lightweight micro-service that parses raw Markdown text into a highly structured Abstract Syntax Tree (AST) JSON object. Designed for frontend developers, documentation engines, and CMS builders.
 
 ## 🚀 Live API Endpoint
-`https://<YOUR-HUGGINGFACE-USERNAME>-<YOUR-SPACE-NAME>.hf.space/parse`
+`https://perfex-markdown-to-json.hf.space/parse`
 
 ## 🛠️ How to Use (Quick Start)
 
