@@ -37,7 +37,6 @@ Hey there! I am a teenage developer from Nigeria building open-source backend to
 
 This API is 100% free to use with reasonable rate limits. If this tool saved you hours of setup time or server costs, please consider supporting my journey toward buying my first coding laptop!
 
-☕ **[Support Me on Buy Me a Coffee](https://buymeacoffee.com)**  
-💼 **[Support Me on Ko-fi](https://ko-fi.com)**
+☕ **[Support Me on Buy Me a Coffee]
 
 Thank you for supporting young developers!
